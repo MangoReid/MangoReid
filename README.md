@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello there, I'm MangoReid
 
-<!--
-**MangoReid/MangoReid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer who big on birdwatching
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Native Ukrainian, conversational Polish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a network engineer. Probably debugging something. Based in Auckland.
+
+**What do you work with?**
+Haskell, Java & Kotlin, Python, Go & Rust, C, Swift, Python & Django.
+
+**What do you do outside of code?**
+Never far from cats. Usually outside when the weather cooperates.
+
+_Always happy to talk shop._
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
